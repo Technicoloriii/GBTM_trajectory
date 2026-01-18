@@ -1,0 +1,1 @@
+This julia code is used for GBTM trajectory analysis. It's made based on the R code. One can use this as a alogrithm to decide the groups, while this script cannot draw the trajectory currently.
